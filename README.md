@@ -6,7 +6,7 @@ Professional AI music creator for Windows. Create instrumental music or full son
 
 Get the latest installer from the **[Releases page](https://github.com/sokhengboun/melodia-studio/releases/latest)**:
 
-**MelodiaStudio-Setup-1.0.3.exe**
+**MelodiaStudio-Setup-1.0.3.exe** (also in the [`release/`](release/) folder)
 
 Installed copies update themselves automatically when a new version is released.
 
